@@ -14,6 +14,4 @@ Die Programmiersprache des Projekts ist 'TypeScript'.
 Als Standard Entwicklungsumgebung wurde für dieses Projekt WebStorm gewählt.
 * Herunterladen und installieren von [WebStorm](https://www.jetbrains.com/webstorm/download/)
 
-:::info
 :bulb: **Hinweis:** Für Studenten ist diese IDE, sowie alle weiteren Tools von Jetbrains, kostenlos. Falls ihr euch noch nicht als Student auf der Seite registriert habt, könnt ihr dies **[hier](https://www.jetbrains.com/student/)** tun.
-:::
