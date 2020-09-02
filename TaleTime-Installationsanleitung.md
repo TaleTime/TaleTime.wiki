@@ -47,8 +47,3 @@ Zum ersten Build des Projekts, sind die Befehle Notwendig, die in der TaleTime [
 Das mühselige ausführen dieser Befehle, kann einem durch die 'TaleTimeInit.bat'-Datei für Windows erspart bleiben.
 Dazu muss die Datei durch einen einfachen Doppelklick ausgeführt werden.
 Die Datei befindet sich im Root-Verzeichnis des Projekt AST's (aktuell im ionic-branch).
-
-# Verwendete Frameworks
-* Anfangs wurde das Projekt als ein Native Build ausgelifert. Durch 'ionic' und 'cordova' soll das Projekt auf iOS oder Android bereitsgestellt werden.
-* Aktuell wird das Projekt als eine Progressive Web App (PWA) bereitgestellt. somit sind die Techologien 'ionic' und 'cordova' nicht mehr notwendig.
-* Die aktuelle Demo des Projekts als PWA kann auf folgender [Firebase-URL](https://tale-time.firebaseapp.com) aufgerufen werden.
