@@ -2,6 +2,7 @@ TaleTime Dokument
 
 1. [Installationsanleitung](#Installationsanleitung)
 2. [IDE Settings](#IDESettings)
+3. [GIT](#Git)
 
 # Installationsanleitung
 Dieses Dokument dient dazu einen Reibungslosen Einstieg in das Projekt 'TaleTime' zu gewährleisten. Unter anderem wird erklärt wie das Projekt installiert, getestet und gebaut wird. Dazu kommen genauere Einblicke in die Technischen Grundlagen wie Authentifizierung, Cloud Storage, Accountverwaltung, etc.
@@ -22,7 +23,6 @@ Als Standard Entwicklungsumgebung wurde für dieses Projekt WebStorm gewählt.
 :bulb: **Hinweis:** Für Studenten ist diese IDE, sowie alle weiteren Tools von Jetbrains, kostenlos. Falls ihr euch noch nicht als Student auf der Seite registriert habt, könnt ihr dies **[hier](https://www.jetbrains.com/student/)** tun.
 
 # IDESettings
-
 Um zu vermeiden das Webstorm bei jedem Mitglied den Quellcode verschieden formatiert und so der gleiche Quellcode immer wieder durch Umformatierung commited wird, gibt es die folgende Configurationsdatei. Dies ist nur ein Vorschlag, natürlich kann auch eine eigene verwendet werden!
 
 [Settings.zip](./settings.zip)
@@ -33,6 +33,7 @@ Um die Angehängte Settings.zip-Datei in WebStorm zu importieren, muss auf der i
 Unten auf Configure und anschließend auf "Import Settings" geklickt werden.
 Der Pfad zur Angehängten Settings.zip-Datei führt zum import der Einstellungen wie z.B. Code-Style.
 
+#Git
 #### Git
 Zur Versionierierung des Quellcodes wird der weitverbreitete Standard Git verwendet.
 * Herunterladen und installieren von [Git](https://git-scm.com/downloads)
