@@ -34,6 +34,7 @@ Unten auf Configure und anschließend auf "Import Settings" geklickt werden.
 Der Pfad zur Angehängten Settings.zip-Datei führt zum import der Einstellungen wie z.B. Code-Style.
 
 #Git
+
 #### Git
 Zur Versionierierung des Quellcodes wird der weitverbreitete Standard Git verwendet.
 * Herunterladen und installieren von [Git](https://git-scm.com/downloads)
