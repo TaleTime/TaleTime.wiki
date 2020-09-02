@@ -1,4 +1,4 @@
-TaleTime Dokument
+## TaleTime Dokumentation
 
 1. [Installationsanleitung](#Installationsanleitung)
 2. [IDE Settings](#IDESettings)
