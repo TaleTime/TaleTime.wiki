@@ -8,7 +8,7 @@ TaleTime Dokument
 6. [Ist - Zustand](#Ist)
 7. [Soll - Zustand](#Soll)
 8. [Offene Bugs](#Bugs)
-9. [Projektaufgabe)(#Projektaufbau)
+9. [Projektaufgabe](#Projektaufbau)
 10. [Zukunftsideen](#Zukunftsideen)
 
 # Installationsanleitung
