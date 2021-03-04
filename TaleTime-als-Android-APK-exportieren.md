@@ -1,4 +1,4 @@
-## Voraussetzung
+# Voraussetzung
 
 Damit die Android-APK exportiert werden kann, mussten folgende Angaben in der `config.xml` und `package.json` vorgenommen werden:
 ```
@@ -14,7 +14,7 @@ Um das Ionic-Projekt erfolgreich in eine Android-APK exportieren zu können, wer
 * Herunterladen und installieren von [Android SDK](https://developer.android.com/studio)
 
 
-## APK exportieren
+# APK exportieren
 
 Falls noch nicht vorhanden, kann die Plattform Android zu den unterstützten Plattformen des Ionic-Projekts hinzugefügt werden. Mithilfe dieser Ressourcen kann dann später die App lokal emuliert oder in eine Android-APK exportiert werden. Dieser Schritt muss nur einmal zu Beginn ausgeführt werden.
 ```console
@@ -29,14 +29,14 @@ ionic cordova build --release android
 Die nun exportierte Android-APK befindet sich im Unterverzeichnis `\platforms\android\app\build\outputs\apk\release\app-release-unsigned.apk` des Ionic-Projekts.
 
 
-## Signing der APK
+# Signing der APK
 
 Um die folgenden Schritte auszuführen, ist es am einfachsten die Windows-Powershell innerhalb des zuvor genannten Unterverzeichnesses zu starten. Dies ist beispielsweise möglich über:
 ```console
 ALT + D -> Powershell als Administrator ausführen
 ```
 
-### Keystore erstellen
+## Keystore erstellen
 
 Falls noch nicht vorhanden, muss ein Keystore erstellt werden. Mithilfe von diesem kann die exportierte Android-APK später gesigned werden. Hierfür sind keine weiteren Tools notwendig. Dieser Schritt muss nur einmal zu Beginn ausgeführt werden.
 
@@ -66,7 +66,7 @@ Wie lautet der Ländercode (zwei Buchstaben) für diese Einheit?
 ```
 
 
-### APK signieren und optimieren
+## APK signieren und optimieren
 
 Schließlich kann die noch unsignierte Android-APK mit diesem Keystore signiert werden.
 ```console
