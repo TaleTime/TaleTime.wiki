@@ -1,4 +1,3 @@
-# TaleTime als Android-APK exportieren
 ## Voraussetzung
 
 Damit die Android-APK exportiert werden kann, mussten folgende Angaben in der `config.xml` und `package.json` vorgenommen werden:
