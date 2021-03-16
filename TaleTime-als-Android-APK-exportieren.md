@@ -75,7 +75,7 @@ jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore taletime.keysto
 
 Um die signierte Android-APK zu optimieren und ihren finalen Namen festzulegen muss anschließend ein `zipalign` durchgeführt werden.
 ```console
-zipalign -v 4 app-release-signed.apk taletime.apk
+zipalign -v 4 app-release-unsigned.apk taletime.apk
 ```
 
 Die für eine Installation auf einem Android-Endgerät fertige Android-APK befindet sich nun unter dem Namen `taletime.apk` im selben Unterverzeichnis.
