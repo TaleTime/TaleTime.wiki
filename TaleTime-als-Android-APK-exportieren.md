@@ -70,7 +70,7 @@ Wie lautet der Ländercode (zwei Buchstaben) für diese Einheit?
 
 Schließlich kann die noch unsignierte Android-APK mit diesem Keystore signiert werden.
 ```console
-jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore my-release-key.keystore app-release-unsigned.apk taletime
+jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore taletime.keystore app-release-unsigned.apk taletime
 ```
 
 Um die signierte Android-APK zu optimieren und ihren finalen Namen festzulegen muss anschließend ein `zipalign` durchgeführt werden.
