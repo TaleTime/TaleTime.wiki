@@ -209,6 +209,9 @@ Der Save-Game-Service liefert Informationen zum Spielstand des aktuellen Profils
 ### Player-Params-Service
 Der Player-Params-Service dient dazu die Parameter zu einer Geschichte an die Player-Page zu übergeben.
 
+### Firebase-Service
+Der Firebase-Service dient zur Beschaffung der Daten aus der Firebase-Realtime-Datenbank.
+
 ## Authentifizierung
 Wie bereits erwähnt, wird zu Authentifizierung von Nutzern, Firebase verwendet. Dadurch haben die Nutzer die Möglichkeit sich per Email, Google, Facebook, Github, Yahoo, Microsoft oder Twitter registrieren. Die Komponenten hierzu werden von einer fertigen Library ([ngx-auth-firebaseui](https://github.com/AnthonyNahas/ngx-auth-firebaseui)) zur Verfügung gestellt. Die dazugehörige Dokumentation der einzelnen Komponenten ist ebenfalls auf dieser Seite zu finden. Die Login und Registrierungs Komponenten erledigen einen Großteil der Arbeit, man erhält lediglich über ein Event ein Objekt zurück, welches alle Informationen über den Nutzer enthält. In der 'start-page.ts' wird dieses Event lediglich bei der Anmeldung aufgerufen. Gleiches gilt hier für die Registrierung in 'create-user-account.page.ts'. Die Informationen werden anschließen an den [Auth Service](#Auth-Service) weitergereicht. Hier wird lediglich ein lokales User Objekt mit allen nötigen Information erstellt. 
 
@@ -240,6 +243,14 @@ Der Zugang zu Firebase wird mit einem Google-Account realisiert.
 Die Zugangsdaten zu diesem Google-Account sind:
 * E-Mail:
 * Passwort:
+
+Der Aufbau der Firebase-Datenbank sieht wie folgt aus:
+
+users/{Google-Account-Id}/{Benutzerprofil-Id}:
+* profile
+* settings
+* ArrayOfStories
+* saveGame
 
 ## GitHub
 
