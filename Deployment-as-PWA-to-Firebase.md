@@ -39,7 +39,7 @@ Just run `firebase login` (as stated) and follow the instructions. You will prob
 
 Just repeat step 2 and step 3 from above. 
 
-
+The firebase-console with all the saved informations can be accessed [here](https://console.firebase.google.com/).
 ## Access the PWA
 
 The app can be accessed [here](https://tale-time.web.app/).
