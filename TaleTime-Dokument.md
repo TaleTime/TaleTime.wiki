@@ -24,21 +24,14 @@ Im Folgenden werden die ersten Schritte zum Einstieg in das Projekt TaleTime bes
 
 #### IDE
 Die Programmiersprache des Projekts ist 'TypeScript'.
-Als Standard Entwicklungsumgebung wurde für dieses Projekt WebStorm gewählt.
-* Herunterladen und installieren von [WebStorm](https://www.jetbrains.com/webstorm/download/)
-
-:bulb: **Hinweis:** Für Studenten ist diese IDE, sowie alle weiteren Tools von Jetbrains, kostenlos. Falls ihr euch noch nicht als Student auf der Seite registriert habt, könnt ihr dies **[hier](https://www.jetbrains.com/student/)** tun.
+Als Standard Entwicklungsumgebung wurde für dieses Projekt Visual Studio Code gewählt.
+* Herunterladen und installieren von [Visual Studio Code](https://code.visualstudio.com/)
 
 # IDESettings
-Um zu vermeiden das Webstorm bei jedem Mitglied den Quellcode verschieden formatiert und so der gleiche Quellcode immer wieder durch Umformatierung commited wird, gibt es die folgende Configurationsdatei. Dies ist nur ein Vorschlag, natürlich kann auch eine eigene verwendet werden!
+Zum Formatieren und für Code-Ergänzungen wurden folgende Erweiterungen benutzt:
 
-[Settings.zip](./settings.zip)
- 
-##### Einfügen der Config File in Webstorm
-Um die Angehängte Settings.zip-Datei in WebStorm zu importieren, muss auf der initialen Startpage von Webstorm
-![](https://i.imgur.com/VdpE8PG.png)
-Unten auf Configure und anschließend auf "Import Settings" geklickt werden.
-Der Pfad zur Angehängten Settings.zip-Datei führt zum import der Einstellungen wie z.B. Code-Style.
+[Prettier - Code formatter (Formatierung)](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+[Visual Studio IntelliCode (Code-Ergänzung)](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode)
 
 # Git
 #### Git
