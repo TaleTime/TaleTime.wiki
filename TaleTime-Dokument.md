@@ -25,12 +25,14 @@ Im Folgenden werden die ersten Schritte zum Einstieg in das Projekt TaleTime bes
 #### IDE
 Die Programmiersprache des Projekts ist 'TypeScript'.
 Als Standard Entwicklungsumgebung wurde für dieses Projekt Visual Studio Code gewählt.
+
 * Herunterladen und installieren von [Visual Studio Code](https://code.visualstudio.com/)
 
 # IDESettings
 Zum Formatieren und für Code-Ergänzungen wurden folgende Erweiterungen benutzt:
 
 [Prettier - Code formatter (Formatierung)](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+
 [Visual Studio IntelliCode (Code-Ergänzung)](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode)
 
 # Git
@@ -56,9 +58,9 @@ Das mühselige ausführen dieser Befehle, kann einem durch die 'TaleTimeInit.bat
 Dazu muss die Datei durch einen einfachen Doppelklick ausgeführt werden.
 Die Datei befindet sich im Root-Verzeichnis des Projekt AST's (aktuell im ionic-branch).
 
-In Webstorm kann das Projekt über den Befehl:
+In VSCode kann das Projekt über den Befehl:
 ```console
-ng serve
+ionic serve
 ```
 gestartet werden.
 Wenn die Sprachausgabe (das vorlesen der Geschichten) ebenfalls mitgestartet werden soll, dann muss folgender Befehl verwendet werden:
@@ -70,7 +72,7 @@ ionic cordova run
 ## Verwendete Frameworks
 * Anfangs wurde das Projekt als ein Native Build ausgelifert. Durch 'ionic' und 'cordova' soll das Projekt auf iOS oder Android bereitsgestellt werden.
 * Aktuell wird das Projekt als eine Progressive Web App (PWA) bereitgestellt. somit sind die Techologien 'ionic' und 'cordova' nicht mehr notwendig.
-* Die aktuelle Demo des Projekts als PWA kann auf folgender [Firebase-URL](https://tale-time.firebaseapp.com) aufgerufen werden.
+* Die aktuelle Demo des Projekts als PWA kann auf folgender [Firebase-URL](https://tale-time.web.app/) aufgerufen werden.
 
 # FirebasePublish
 ## Projekt auf Firebase veröffentlichen
@@ -100,6 +102,13 @@ Google-Firebase wurde insofern in das Projekt integriert, dass es Benutzer mögl
 Außerdem wurde die Möglichkeit geschaffen Daten im Google-Account des jeweiligen Benutzers zu speichern.
 Diese Möglichkeit kann eventuell zum [Speichern von Spielständen in Google-Firebase](https://hackmd.io/LBunyi3OQF62E0XYsxbwmw?both#Speichern-von-Spielst%C3%A4nden-in-Google-Firebase) genutzt werden.
 
+### Speichern von Spielständen in Google-Firebase
+Die vorhandene Google-Firebase Integration wird genutzt werden um Spielstände im Google-Account des jeweiligen Benutzers in Echtzeit zu speichern.
+
+### Spielstände/Geschichtsfortschritt online speichern
+Der aktuelle  Geschichtsfortschritt wird in Google Firebase gespeichert.
+Dies passiert in einer Google Firebase Echtzeitdatenbank.
+
 ### Benutzerverwaltung
 Es wurde eine Benutzerverwaltung implementiert, die es ermöglicht pro Account mehrere Benutzer anzulegen (ähnlich wie Netflix) und Spielstände / Einstellungen für jeden Benutzer sperat zu ändern und zu speichern. 
 
@@ -117,8 +126,6 @@ Da die Sourcecode Versionierung aktuell in GitHub realisiert wird, haben wir uns
 ![](https://i.imgur.com/305qj4L.jpg)
 
 ## Soll
-### Speichern von Spielständen in Google-Firebase
-Die vorhandene Google-Firebase Integration soll genutzt werden um Spielstände im Google-Account des jeweiligen Benutzers zu speichern.
 
 ### Ersetzen ungenutzter Abhängigkeiten
 Alte nicht mehr genutzte Abhängigkeiten sollen aus dem Projekt entfernt werden. Damit das Projekt wieder aufgeräumter wird und weniger Speicherplatz benötigt.
@@ -130,13 +137,6 @@ Hier sind vorallem folgende Sachen zu klären:
 - Wo werden die Daten gespeichert?
 - Wie werden die Audio Dateien geteilt?
 - Kann jeder Geschichten hochladen (mit und ohne Audio) und andere können diese Abonnieren?
-
-### Spielstände/Geschichtsfortschritt online speichern
-Der aktuelle  Geschichtsfortschritt wird bereits lokal auf dem Gerät gespeichert, aber noch nicht in Google Firebase bei dem Benutzer selbst.
-Hier ist folgendes zu beachten:
-Entweder die Daten bei Google Firebase im Cloud-Speicher speichern oder
-in Google Firebase in der Echtzeitdatenbank.
-Google verlangt, ab einem gewissen Trafic, Geld. Es ist vorher zu überlegen und abzuklären, welcher Dienst am meisten Sinn macht und man der Bezahlmethode am besten ausweichen kann.
 
 ### Begrenzte Anzahl an Profile
 Pro Account soll es nur eine bestimmte Anzahl an Profilen geben. Vielleicht so 5 Stück?
@@ -156,7 +156,8 @@ Es wär schön, wenn man eigene Geschichten in der App direkt importieren oder s
 ### Bug Fixing
 Aktuell sind folgende Bugs bekannt, die behoben werden müssen:
 * Wenn eine Geschichte zum erstenmal gestartet wird, wird in einer Message-Box "Fortsetzen" Angeboten. Dies macht beim initialen Start einer Geschichte keinen Sinn.
-* Wenn zwei Profile erstellt werden (Profil A und Profil B), werden die Geschichten von Profil A auch bei Profil B angezeigt.
+* Die Profile haben Probleme mit der Spacheinstellung des Browsers.
+* Die Bilder der Geschichten werden nicht immer geladen (Beim Anzeigen der Informationen der hinzugefügten Story)
 
 Die oben genannten und weitere Bugs bzw. issues, sind auf dem Github-Board beschrieben:
 
@@ -224,8 +225,7 @@ Für die Anwendung existieren Unit-Tests um die einzelnen Methoden/Funktionen de
 ### Unit-Tests
 Für jedes Modul existiert eine Datei mit Unit-Tests. Die Dateien sind immer als "modulname.specs.ts" bennant. Außerdem existiert eine Datei "src/utils/karma/mocks.ts" in der die in den Unit-Tests verwendenten Mock-Klassen definiert sind.
 
-Um alle Unit-Tests auszuführen muss die Datei "kamra.conf.js" ausgeführt werden. In Webstorm muss man dazu auf die Datei rechtsklicken und dann auf "Run Karma Unit Tests" klicken.
-Außerdem können die einzlenen Dateien auf die selbe Weise ausgeführt werden.
+Um alle Unit-Tests auszuführen muss die Datei "karma.conf.js" ausgeführt werden. Wie das geht, wird [hier](https://stackoverflow.com/questions/42805028/how-to-debug-karma-tests-in-visual-studio-code) erklärt.
 
 # Profile und Zugänge
 Im laufe des Projekts wurden verschiedene Accounts erstellt. Diese sollen die Entwicklung unterstützen bzw. die Zugänge zu den verwendeten Technologien gewährleisten.
@@ -242,7 +242,7 @@ Der Aufbau der Firebase-Datenbank sieht wie folgt aus:
 users/{Google-Account-Id}/{Benutzerprofil-Id}:
 * profile
 * settings
-* ArrayOfStories
+* stories
 * saveGame
 
 ## GitHub
