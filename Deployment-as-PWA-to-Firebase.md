@@ -42,4 +42,4 @@ Just repeat step 2 and step 3 from above.
 
 ## Access the PWA
 
-The app can be accessed [here](https://taletime-1.firebaseapp.com/).
+The app can be accessed [here](https://tale-time.web.app/).
