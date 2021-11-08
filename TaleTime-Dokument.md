@@ -127,8 +127,8 @@ Da die Sourcecode Versionierung aktuell in GitHub realisiert wird, haben wir uns
 ## Soll
 
 ### Ersetzen ungenutzter Abhängigkeiten
-Alte nicht mehr genutzte Abhängigkeiten sollen aus dem Projekt entfernt werden. Damit das Projekt wieder aufgeräumter wird und weniger Speicherplatz benötigt.
-Mit diesem Task wurde bereits angefangen, aber er schadet nicht, wenn sich das in Ruhe nochmal jemand anschaut.
+Alte nicht mehr genutzte Abhängigkeiten sollen aus dem Projekt entfernt werden. Damit das Projekt wieder schlanker wird und weniger Speicherplatz benötigt.
+Mit dieser Task wurde bereits angefangen. Aber es schadet nicht, wenn sich das in Ruhe nochmal angeschaut wird.
 
 ### Einsprechen von Textpassagen für Benutzer
 Es soll ermöglicht werden das Benutzer einzelne Textpassagen in vorhandenen Geschichten einsprechen können.
@@ -138,15 +138,15 @@ Hier sind vorallem folgende Sachen zu klären:
 - Kann jeder Geschichten hochladen (mit und ohne Audio) und andere können diese Abonnieren?
 
 ### Begrenzte Anzahl an Profile
-Pro Account soll es nur eine bestimmte Anzahl an Profilen geben. Vielleicht so 5 Stück?
+Pro Account soll es nur eine bestimmte Anzahl an Profilen geben. Netflix nutzt hier beispielsweise maximal 5 Stück.
 
 ### Design modernisieren
 Das Design könnte modernisiert werden. 
-Als Vorlage dient [Google Material Design](https://material.io/design).
-Die Absprache über das neue Design sollte trotzdem mit dem Betreuten Professor abgesprochen werden!
+Als Vorlage dient das [Google Material Design](https://material.io/design).
+Die Absprache über das neue Design sollte trotzdem mit dem betreuenden Professor abgesprochen werden.
 
 ### Responsive
-Die Taletime Seite sollte noch responsive für die Mobile ansicht werden.
+Die Taletime Seite sollte noch responsive für die Mobile Ansicht werden.
 
 ### Eigene Geschichten
 Es wär schön, wenn man eigene Geschichten in der App direkt importieren oder sogar erstellen kann.
@@ -154,44 +154,41 @@ Es wär schön, wenn man eigene Geschichten in der App direkt importieren oder s
 # Bugs
 ### Bug Fixing
 Aktuell sind folgende Bugs bekannt, die behoben werden müssen:
-* Wenn eine Geschichte zum erstenmal gestartet wird, wird in einer Message-Box "Fortsetzen" Angeboten. Dies macht beim initialen Start einer Geschichte keinen Sinn.
+* Startet man eine Geschichte zum ersten Mal, wird in einer Message-Box "Fortsetzen" Angeboten. Dies macht beim initialen Start einer Geschichte keinen Sinn.
 * Die Profile haben Probleme mit der Spacheinstellung des Browsers.
-* Die Bilder der Geschichten werden nicht immer geladen (Beim Anzeigen der Informationen der hinzugefügten Story)
+* Die Bilder der Geschichten werden nicht immer geladen (beim Anzeigen der Informationen der hinzugefügten Story).
 
-Die oben genannten und weitere Bugs bzw. issues, sind auf dem Github-Board beschrieben:
+Die oben genannten und weitere Bugs bzw. Issues, sind auf dem Github-Board beschrieben:
 
 [Github-Board](https://github.com/TaleTime/TaleTime/projects/6)
 
 # Projektaufbau
 
 Im folgenden Kapitel wird der Aufbau des Projekts behandelt.
-Die einzelnen Komponenten der Module und die Services werden erläutert.
+Dabei wird auf die einzelnen Komponenten der Module und die Services eingegangen.
 
 ## Module
-Unter Modulen sind die Komponenten zu verstehen, die die Logik und die Visualisierung der Applikation beinhaltet.
+Module sind die Komponenten, welche die Logik und Visualisierung der Applikation definieren.
 Die einzelnen Module sind in der Projektstruktur unter /src/app/pages zu finden.
 
 ### Aufbau der Module
 Die Module bestehen aus 5 Dateien mit folgenden Endungen:
 
-* *.module.ts
-    * Enthält sonstige Informationen wie Abhängikeiten etc.
-* *.page.html
-    * Enthält das HTML der Seite
-* *.page.scss
-    * Enthält das Stylesheet der Seite
-* *.page.spec.ts
-    * Enthält die zugehörigen Tests
-* *.page.ts
-    * Enthält den zur Verwendung der Seite notwendigen TypeScript Code
+Endung | Erläuterung
+-------- | -------- 
+`*.module.ts`   | Enthält sonstige Informationen wie Abhängikeiten etc.  
+`*.page.html`   | Enthält das HTML der Seite  
+`*.page.scss`   | Enthält das Stylesheet der Seite  
+`*.page.spec.ts `  | Enthält die zugehörigen Tests  
+`*.page.ts `  | Enthält den zur Verwendung der Seite notwendigen TypeScript Code  
 
 ## Services
-Die auf einer Setie verwendeten Services müssen in der passenden "*.page.ts" Datei importiert und im Konstruktor als Übergabeparameter hinzugefügt werden.
+Die auf einer Seite verwendeten Services müssen in der passenden `*.page.ts` Datei importiert und im Konstruktor als Übergabeparameter hinzugefügt werden.
 
 Nachfolged sind einige für diese Anwendung wichtige Services aufgelistet.
 
 ### Auth-Service
-Der Auth-Service dient zum anlegen, verwlaten und löschen von Benutzern und deren Profilen. Insbesondere kann mit Hilfe des Auth-Services überprüft werden welcher Benutzer mit welchem Profil gerade eingeloggt ist. Außerdem bietet er Funktionen um Benutzer einzuloggen und auszuloggen sowie das profil zu wechseln.
+Der Auth-Service dient zum Anlegen, Verwalten und Löschen von Benutzern und deren Profilen. Insbesondere kann mit Hilfe des Auth-Services überprüft werden welcher Benutzer mit welchem Profil gerade eingeloggt ist. Außerdem bietet er Funktionen um Benutzer einzuloggen, auszuloggen oder das Profil zu wechseln.
 
 ### Settings-Service
 Der Settings-Service bietet die Möglichkeiten die Einstellungen der Benutzer abzurufen, zu speichern und zu ändern. Es existieren dabei für jedes Profil seperate Einstellungen.
@@ -200,13 +197,14 @@ Der Settings-Service bietet die Möglichkeiten die Einstellungen der Benutzer ab
 Der Save-Game-Service liefert Informationen zum Spielstand des aktuellen Profils und bietet die Möglichkeit Spielstände abzuspeichern.
 
 ### Player-Params-Service
-Der Player-Params-Service dient dazu die Parameter zu einer Geschichte an die Player-Page zu übergeben.
+Der Player-Params-Service dient dazu die Parameter einer Geschichte an die Player-Page zu übergeben.
 
 ### Firebase-Service
 Der Firebase-Service dient zur Beschaffung der Daten aus der Firebase-Realtime-Datenbank.
 
 ## Authentifizierung
-Wie bereits erwähnt, wird zu Authentifizierung von Nutzern, Firebase verwendet. Dadurch haben die Nutzer die Möglichkeit sich per Email, Google, Facebook, Github, Yahoo, Microsoft oder Twitter registrieren. Die Komponenten hierzu werden von einer fertigen Library ([ngx-auth-firebaseui](https://github.com/AnthonyNahas/ngx-auth-firebaseui)) zur Verfügung gestellt. Die dazugehörige Dokumentation der einzelnen Komponenten ist ebenfalls auf dieser Seite zu finden. Die Login und Registrierungs Komponenten erledigen einen Großteil der Arbeit, man erhält lediglich über ein Event ein Objekt zurück, welches alle Informationen über den Nutzer enthält. In der 'start-page.ts' wird dieses Event lediglich bei der Anmeldung aufgerufen. Gleiches gilt hier für die Registrierung in 'create-user-account.page.ts'. Die Informationen werden anschließen an den [Auth Service](#Auth-Service) weitergereicht. Hier wird lediglich ein lokales User Objekt mit allen nötigen Information erstellt. 
+Wie bereits erwähnt, wird zu Authentifizierung von Nutzern, Firebase verwendet. Dadurch haben die Nutzer die Möglichkeit sich per Email, Google, Facebook, Github, Yahoo, Microsoft oder Twitter registrieren. Die Komponenten hierzu werden von einer fertigen Library ([ngx-auth-firebaseui](https://github.com/AnthonyNahas/ngx-auth-firebaseui)) zur Verfügung gestellt. Die dazugehörige Dokumentation der einzelnen Komponenten ist ebenfalls auf dieser Seite zu finden. <break>
+Die Login und Registrierungs Komponenten erledigen einen Großteil der Arbeit, man erhält lediglich über ein Event ein Objekt zurück, welches alle Informationen über den Nutzer enthält. In der 'start-page.ts' wird dieses Event nur bei der Anmeldung aufgerufen. Gleiches gilt hier für die Registrierung in 'create-user-account.page.ts'. Die Informationen werden anschließen an den [Auth Service](#Auth-Service) weitergereicht. Hier wird lediglich ein lokales `User` Objekt mit allen nötigen Information erstellt. 
 
 ## Routing
 In den Routing Dateien der Applikation wird beschrieben wie sich die App verhalten soll wenn eine bestimmte URL innerhalb der App aufgerufen wird. Mit dem Zusatz \[LoggedInGuard\] können Nutzer nur auf diese Resource zugreifen, wenn sie eingeloggt sind. Ist ein Nutzer nicht eingeloggt so wird er auf die Startseite umgeleitet. Die Umleitung bei nicht eingeloggten Nutzern kann in der firebase config(environment.ts) unter der Option 'authGuardFallbackURL' geändert werden.
@@ -222,7 +220,7 @@ Die Routen der Anwendung sind in den folgenden Dateien hinterlegt:
 Für die Anwendung existieren Unit-Tests um die einzelnen Methoden/Funktionen der Anwendung zu testen.
 
 ### Unit-Tests
-Für jedes Modul existiert eine Datei mit Unit-Tests. Die Dateien sind immer als "modulname.specs.ts" bennant. Außerdem existiert eine Datei "src/utils/karma/mocks.ts" in der die in den Unit-Tests verwendenten Mock-Klassen definiert sind.
+Für jedes Modul existiert eine Datei mit Unit-Tests. Die Dateien sind immer als `modulname.specs.ts` bennant. Außerdem existiert eine Datei `src/utils/karma/mocks.ts` in der die in den Unit-Tests verwendenten Mock-Klassen definiert sind.
 
 Um alle Unit-Tests auszuführen muss die Datei "karma.conf.js" ausgeführt werden. Wie das geht, wird [hier](https://stackoverflow.com/questions/42805028/how-to-debug-karma-tests-in-visual-studio-code) erklärt.
 
@@ -252,15 +250,15 @@ Dieser Account ist **NUR** zum auschecken des Codes in ein Build-Tool zu verwend
 * Passwort: 
 
 ## HTW E-Mail
-Der Zugriff auf das Konto der TaleTime HTW E-Mail Adresse, kann zur bestätigung der E-Mail Adresse für gewisse Applikationen wie Build-Umgebungen notwendig sein. Die E-Mails auf diese Adresse werden aktuell auf die die Adresse des betreuenden Professors geforwarded. Dies hat zur folge, dass die E-Mails nur zu dem Professor gelangen und nicht auf die HTW Mail.
-Der vollständigkeits halber, sind hier dennoch die Zugangsdaten:
+Der Zugriff auf das Konto der TaleTime HTW E-Mail Adresse, kann zur bestätigung der E-Mail Adresse für gewisse Applikationen wie Build-Umgebungen notwendig sein. Die E-Mails auf diese Adresse werden aktuell auf die die Adresse des betreuenden Professors weitergeleitet. Dies hat zur folge, dass die E-Mails nur zu dem Professor gelangen und nicht auf die HTW Mail.
+Der vollständigkeitshalber, sind hier dennoch die Zugangsdaten:
 * E-Mail:
 * Passwort:
 
 # Zukunftsideen
 Hier werden Ideen beschrieben, die im weiteren Projektverlauf implementiert werden können.
 
-### Geschichtes Bibliothek
+### Geschichten Bibliothek
 Eine Art Bibliothek in der alle Geschichten aufgelistet werden, die ein Benutzer auswählen kann. Im Sinne von abonnieren oder herunterladen oder streamen.
 Im Zuge dessen, soll es dann auch möglich sein, bestimmte Geschichten als Favoriten zu markieren.
 
@@ -268,7 +266,7 @@ Im Zuge dessen, soll es dann auch möglich sein, bestimmte Geschichten als Favor
 Da das Projekt zum jetzigen Zeitpunkt nur zwei Geschichten umfasst, wäre es schön, wenn es die Möglichkeit gibt, selbst Geschichten zu erstellen und diese zu veröffentlichen. Wie bereits oben beschrieben, wäre es wichtig vorher zu klären, wo die Geschichten gespeichert werden und wie diese geteilt oder von anderen Benutzer verwendet werden können.
 
 ### Animationen
-Es wär vielleicht schön, wenn es die Möglichkeit gibt, die Geschichte noch etwas zu visualisieren. So das zu den entsprechenden Geschichtsabschnitten die Möglichkeit besteht, ein Bild einzufügen. Vielleicht kann man daraus auch schöne Übergänge schaffen und jenach Auswahl in der Geschichte wird der Übergang zum nächsten Abschnitt im Bild animiert und dann erscheint der neue Geschichtsabschnitt. 
-Ein Beispiel: Eine Fussball Geschichte der Spieler steht vor dem Tor und hat jetzt die Wahl zu Passen oder ins Tor zu schießen. Der Spieler entscheidet sich für den Tor Schuss. Der Text verschwindet das Bild wird größer und man sieht eine Bild Abfolge (vllt auch ein kleines Video?) wie der Fussball Spieler in der Geschichte ein Stück aufs Tor läuft und dann schießt. Erst nach der Schuss "Animation" folgt der nächste Geschichtsabschnitt.
+Es wäre schön, wenn es die Möglichkeit gibt, die Geschichte noch etwas zu visualisieren. So das zu den entsprechenden Geschichtsabschnitten die Möglichkeit besteht, ein Bild einzufügen. Vielleicht kann man daraus auch schöne Übergänge schaffen und jenach Auswahl in der Geschichte wird der Übergang zum nächsten Abschnitt im Bild animiert und dann erscheint der neue Geschichtsabschnitt.<break> 
+_Ein Beispiel:_ Eine Fussball Geschichte der Spieler steht vor dem Tor und hat jetzt die Wahl zu Passen oder ins Tor zu schießen. Der Spieler entscheidet sich für den Tor Schuss. Der Text verschwindet das Bild wird größer und man sieht eine Bild Abfolge (vllt auch ein kleines Video?) wie der Fussball Spieler in der Geschichte ein Stück aufs Tor läuft und dann schießt. Erst nach der Schuss "Animation" folgt der nächste Geschichtsabschnitt.
 Hier ist natürlich die Frage zu klären wie man solche Animationen/Bilder/Videos am besten darstellt und in die Geschichte einbindet. Schließlich muss der Geschichtenschreiber die Animation vorher schon erstellen. Oder zumindest das Bild. 
 Wäre für den Anfang auch okay, wenn mehr Bilder für einzelne Geschichtsabschnitt gegeben wären.
