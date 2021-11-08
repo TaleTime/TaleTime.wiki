@@ -12,10 +12,10 @@
 10. [Zukunftsideen](#Zukunftsideen)
 
 # Installationsanleitung
-Dieses Dokument dient dazu einen Reibungslosen Einstieg in das Projekt 'TaleTime' zu gewährleisten. Unter anderem wird erklärt wie das Projekt installiert, getestet und gebaut wird. Dazu kommen genauere Einblicke in die Technischen Grundlagen wie Authentifizierung, Cloud Storage, Accountverwaltung, etc.
+Dieses Dokument dient dazu einen reibungslosen Einstieg in das Projekt 'TaleTime' zu gewährleisten. Unter anderem wird erklärt wie das Projekt installiert, getestet und gebaut wird. Dazu kommen genauere Einblicke in die technischen Grundlagen wie Authentifizierung, Cloud Storage, Accountverwaltung, etc.
 <!-- Diese Anleitung dient zum Einstieg in das Projekt 'TaleTime'. Der Einstiegspunkt in das Projekt und die Accountabhängigkeiten werden in diesem Dokument festgehalten. -->
 ## Erste Schritte
-Im Folgenden werden die ersten Schritte zum Einstieg in das Projekt TaleTime beschrieben. Die hier gelisteten Technologien werden zum compilieren und bauen des Projekts benötigt.
+Im Folgenden werden die ersten Schritte zum Einstieg in das Projekt TaleTime beschrieben. Die hier gelisteten Technologien werden zum Kompilieren und Bauen des Projekts benötigt.
 
 ### Voraussetzung
 > Das Projekt TaleTime ist ein Ionic Projekt auf Angular Basis.
@@ -24,7 +24,7 @@ Im Folgenden werden die ersten Schritte zum Einstieg in das Projekt TaleTime bes
 
 #### IDE
 Die Programmiersprache des Projekts ist 'TypeScript'.
-Als Standard Entwicklungsumgebung wurde für dieses Projekt Visual Studio Code gewählt.
+Als Standard-Entwicklungsumgebung wurde für dieses Projekt Visual Studio Code gewählt.
 
 * Herunterladen und installieren von [Visual Studio Code](https://code.visualstudio.com/)
 
@@ -48,7 +48,7 @@ npm install -g firebase-tools
 
 #### Github Quellcode herunterladen 
 Der Quellcode des Projekts, ist auf GitHub versioniert.
-Die Einladung zur Organisation 'TaleTime' muss vom betreunden Professor getätigt werden.
+Die Einladung zur Organisation _TaleTime_ muss vom betreuenden Professor getätigt werden.
 Anschließend kann der Quellcode von hier geclonet werden.
 [Tale-Time Sourcecode](https://github.com/TaleTime/TaleTime)
 
@@ -63,7 +63,7 @@ In VSCode kann das Projekt über den Befehl:
 ionic serve
 ```
 gestartet werden.
-Wenn die Sprachausgabe (das vorlesen der Geschichten) ebenfalls mitgestartet werden soll, dann muss folgender Befehl verwendet werden:
+Wenn die Sprachausgabe (das Vorlesen der Geschichten) ebenfalls mitgestartet werden soll, dann muss folgender Befehl verwendet werden:
 ```console
 ionic cordova run
 ```
@@ -71,7 +71,7 @@ ionic cordova run
 # Frameworks
 ## Verwendete Frameworks
 * Anfangs wurde das Projekt als ein Native Build ausgelifert. Durch 'ionic' und 'cordova' soll das Projekt auf iOS oder Android bereitsgestellt werden.
-* Aktuell wird das Projekt als eine Progressive Web App (PWA) bereitgestellt. somit sind die Techologien 'ionic' und 'cordova' nicht mehr notwendig.
+* Aktuell wird das Projekt als eine Progressive Web App (PWA) bereitgestellt. Somit werden die Technologien _ionic_ und _cordova_ nicht mehr benötigt.
 * Die aktuelle Demo des Projekts als PWA kann auf folgender [Firebase-URL](https://tale-time.web.app/) aufgerufen werden.
 
 # FirebasePublish
@@ -82,7 +82,7 @@ Um den aktuellen stand des Projektes auf Firebase hochladen zu können, müssen 
 ```console
  firebase login
 ```
-2. Aktuelles Projekt builden
+2. Aktuelles Projekt bauen
 ```console
  ionic build --prod
 ```
@@ -92,7 +92,6 @@ Um den aktuellen stand des Projektes auf Firebase hochladen zu können, müssen 
 ```
 
 # Ist
-## Ist
 ### Todos abarbeiten
 Die Gruppe vor uns hat das Projekt auf Ionic 4 umgestellt. Im Zuge der Umstellung wurden bereits Fehler behoben, 
 die durch die Umstellung auf Ionic 4 entstanden sind. Dennoch waren weitere Todos offen, die von uns bearbeitet wurden.
@@ -110,13 +109,13 @@ Der aktuelle  Geschichtsfortschritt wird in Google Firebase gespeichert.
 Dies passiert in einer Google Firebase Echtzeitdatenbank.
 
 ### Benutzerverwaltung
-Es wurde eine Benutzerverwaltung implementiert, die es ermöglicht pro Account mehrere Benutzer anzulegen (ähnlich wie Netflix) und Spielstände / Einstellungen für jeden Benutzer sperat zu ändern und zu speichern. 
+Es wurde eine Benutzerverwaltung implementiert, die es ermöglicht pro Account mehrere Benutzer anzulegen (ähnlich wie Netflix) und Spielstände / Einstellungen für jeden Benutzer separat zu ändern und zu speichern. 
 
 ### Progressive Web App
 Das Projekt wurde auf Google-Firebase als Progressive Web App bereit gestellt.
 
 ### Build Pipeline
-Nachdem schon die ersten ungenutzten Abhängigkeiten ersetzt wurden, wurde eine Build Pipeline eingerichtet. Die Build Pipeline soll automatisch bei jedem Push auf den Master Branch, die neuste Version des Projektes als Progressive Web App erstellen und bereitstellen.
+Nachdem schon die ersten ungenutzten Abhängigkeiten ersetzt wurden, wurde eine Build Pipeline eingerichtet. Die Build Pipeline soll automatisch bei jedem Push auf den Master Branch, die neuste Version des Projektes als Progressive Web App bauen und bereitstellen.
 Im folgenden ist ein allgemeines Bild und die jetzigen Build Pipeline dargestellt:
 
 ![](https://i.imgur.com/5H9y27s.jpg)
